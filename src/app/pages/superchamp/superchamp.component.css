@@ -1,0 +1,19 @@
+.casino-digit {
+    background: linear-gradient(135deg, #222 25%, #444 75%);
+    border: 2px solid #facc15;
+    box-shadow: 0 0 10px #facc15;
+    border-radius: 0.5rem;
+    width: 2.5rem;
+    height: 3.5rem;
+    margin: 0 0.25rem 0.5rem 0.25rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700;
+    font-size: 2.25rem;
+    color: #facc15;
+    user-select: none;
+    transition: transform 0.3s ease;
+}
+  
